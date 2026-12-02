@@ -87,7 +87,11 @@ The helper script is one file, [`scripts/store.py`](scripts/store.py), Python st
 
 ## More from ApsteQ
 
-More skill packs from ApsteQ are on the way. ⭐ Star this repo to hear about them.
+- [content-marketing-skills](https://github.com/Arsh-Singh1/content-marketing-skills): viral hooks, reel scripts, an AI reel generator, YouTube transcripts and more.
+- [lead-generation-skills](https://github.com/Arsh-Singh1/lead-generation-skills): find B2B leads from free data, cold email that gets replies, deliverability.
+- [local-business-marketing-skills](https://github.com/Arsh-Singh1/local-business-marketing-skills): Google Business Profile, Google reviews, local SEO and a mobile landing page test for local businesses.
+- [job-search-skills](https://github.com/Arsh-Singh1/job-search-skills): find and score jobs, tailor your resume, interview prep and salary negotiation.
+- ⭐ Star this repo to hear about new packs.
 
 You built the app. Now it needs a marketing team, and that's what we built [HypeMyApp](https://hypemyapp.com) to be. Want people to run it for you? [ApsteQ](https://apsteq.com) does app marketing for growing apps.
 
